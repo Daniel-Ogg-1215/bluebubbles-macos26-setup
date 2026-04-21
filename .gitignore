@@ -1,0 +1,18 @@
+# Runtime state — contains machine-specific snapshots (ECID, email, IP, SHA)
+state/
+
+# Config backups created by scripts (openclaw.json.bak-*, etc.)
+*.bak
+*.bak-*
+
+# Downloaded community dylib cache
+community-dylib-*.dylib
+
+# macOS cruft
+.DS_Store
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
